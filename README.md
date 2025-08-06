@@ -64,8 +64,7 @@ Send commands through the serial monitor to switch between modes:
 
 
 ## Breadboard Setup
-issuing the pic.. 
-
+![Image](https://github.com/user-attachments/assets/249cc9e5-304f-4ca5-a31b-14222aa097dd)
 
 ## Notes
 
