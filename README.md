@@ -1,33 +1,33 @@
 # MultiSensor Control System (Arduino)
 
-This Arduino project allows users to switch between multiple sensor modules and control systems via the serial monitor. It supports an LCD for temperature/humidity/distance display, a servo motor, an LDR-controlled LED, and an RGB light controller using a button.
+this arduino project allows users to switch between multiple sensor modules and control systems via the serial monitor. it supports an LCD for temperature/humidity/distance display, a servo motor, an LDR-controlled LED, and an RGB light controller using a button
 
 
 
 ## Components Used
 
-- Arduino Uno
+- arduino Uno
 - DHT11 temperature & humidity sensor
-- Ultrasonic sensor (HC-SR04)
+- ultrasonic sensor (HC-SR04)
 - 16x2 I2C LCD display
 - LDR
-- Potentiometer
-- Servo motor
-- Push button
+- potentiometer
+- servo motor
+- push button
 - RGB LEDs (green & red)
-- Misc. resistors, jumper wires, breadboard
+- misc. resistors, jumper wires, breadboard
 
 
   
 ## Features
 
 ### Mode Switching via Serial
-Send commands through the serial monitor to switch between modes:
-- `lcd`: Displays temperature, humidity, and distance on the LCD
-- `servo`: Controls a servo based on a potentiometer
-- `ldr`: Reads light levels and turns an LED on/off
-- `rgb`: Button toggles between off/green/red LEDs
-- `off`: Turns everything off
+send commands through the serial monitor to switch between modes:
+- `lcd`: displays temperature, humidity, and distance on the LCD
+- `servo`: controls a servo based on a potentiometer
+- `ldr`: reads light levels and turns an LED on/off
+- `rgb`: button toggles between off/green/red LEDs
+- `off`: turns everything off
 
 
 
@@ -36,30 +36,30 @@ Send commands through the serial monitor to switch between modes:
 | Component        | Pin           |
 |------------------|---------------|
 | DHT11            | 2             |
-| Ultrasonic TRIG  | 9             |
-| Ultrasonic ECHO  | 10            |
+| ultrasonic TRIG  | 9             |
+| ultrasonic ECHO  | 10            |
 | LDR              | A0            |
 | LED (for LDR)    | 4             |
-| Potentiometer    | A5            |
-| Servo Motor      | 3             |
-| Push Button      | 8             |
-| Green LED        | 7             |
-| Red LED          | 6             |
-| LCD I2C Address  | 0x27 (16x2)   |
+| potentiometer    | A5            |
+| servo motor      | 3             |
+| push button      | 8             |
+| green LED        | 7             |
+| red LED          | 6             |
+| LCD I2C address  | 0x27 (16x2)   |
 
 
 
 ## How to Use
 
-1. Upload the sketch to your Arduino board.
-2. Open the **Serial Monitor** at `9600 baud`.
-3. Type one of the following commands to activate a mode:
+1. upload the sketch to your Arduino board
+2. open the serial monitor at `9600 baud`
+3. type one of the following commands to activate a mode:
    - `lcd`
    - `servo`
    - `ldr`
    - `rgb`
    - `off`
-4. Observe the behavior change in real time ;)
+4. observe the behavior change in real time ;)
 
 
 
@@ -68,5 +68,5 @@ Send commands through the serial monitor to switch between modes:
 
 ## Notes
 
-- Make sure all sensors and modules are connected properly before powering the Arduino.
-- The button in `rgb` mode toggles through 3 states: all off, green on, red on.
+- make sure all sensors and modules are connected properly before powering the arduino
+- the button in `rgb` mode toggles through 3 states: all off, green on, red on
